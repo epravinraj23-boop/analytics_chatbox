@@ -1,0 +1,9 @@
+OrderDate,Product,Category,Region,Sales,Profit
+2023-01-05,Laptop,Electronics,North,60000,8000
+2023-01-10,Phone,Electronics,South,30000,5000
+2023-02-15,Tablet,Electronics,East,20000,3000
+2023-02-20,Chair,Furniture,West,15000,2000
+2023-03-12,Desk,Furniture,North,25000,4000
+2023-03-18,Printer,Electronics,South,18000,2500
+2023-04-05,Sofa,Furniture,East,40000,6000
+2023-04-25,Laptop,Electronics,West,55000,7000
